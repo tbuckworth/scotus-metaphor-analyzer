@@ -1,0 +1,55 @@
+SUPREME COURT OF THE UNITED STATES
+
+No. 23-1047
+
+MARGARET HARTWELL, ET AL., PETITIONERS v. NATIONAL PARK SERVICE, ET AL.
+
+[June 15, 2025]
+
+JUSTICE BRENNAN delivered the opinion of the Court.
+
+I
+
+The question before us strikes at the very foundations of our constitutional architecture. We must decide whether the National Park Service's sweeping closure of 2.3 million acres of federal land to traditional ceremonial access violates the Free Exercise Clause of the First Amendment. In navigating these waters, we confront once again the tension between governmental authority over public lands and the bedrock rights of indigenous communities to practice their faith.
+
+Petitioners are members of the Klamath River Tribes, whose spiritual traditions are woven into the landscape of the Cascade Range. For centuries beyond the memory of any living person, their ancestors walked these mountain paths to reach sacred sites where, they believe, the boundary between the human world and the spirit world grows thin. The government now seeks to erect a wall between these communities and the wellspring of their faith.
+
+II
+
+The Free Exercise Clause is not a mere ornamental fixture in the Bill of Rights. It is a load-bearing pillar of the constitutional structure, designed to shelter the most intimate expressions of human conscience from the heavy hand of the state. See Sherbert v. Verner, 374 U. S. 398 (1963). When the government places a substantial burden on religious exercise, it must demonstrate that its actions serve a compelling interest and are narrowly tailored to achieve that end.
+
+The government argues that its land-management authority is a broad umbrella that covers all decisions regarding access, and that no individual possesses a right to enter closed federal lands. This framing, however, mistakes the map for the territory. The question is not whether the government may generally regulate access to public lands—it plainly can—but whether a regulation that functions as a roadblock to sincere religious exercise demands heightened scrutiny.
+
+III
+
+We have long recognized that rights do not exist in hermetically sealed compartments. The freedom of religion does not evaporate at the boundary of a national park. Nor does the government's proprietary interest in land management give it a blank check to override fundamental liberties. The Constitution is not a fair-weather charter; its protections travel with the citizen.
+
+The District Court weighed the competing interests and found the balance tipping decisively toward the petitioners. We agree. The government's conservation rationale, while legitimate, is not the iron fortress it claims. The record reveals that the closure was painted with far too broad a brush. Less restrictive alternatives—permit systems, seasonal access windows, designated ceremonial corridors—were never seriously explored. The government reached for a sledgehammer when a scalpel would have sufficed.
+
+IV
+
+The dissent warns that our holding today opens the floodgates to a torrent of claims that would drown the government's ability to manage public resources. We do not share this alarm. Our decision is a narrow path, not a superhighway. We hold only that where the government's land-management decisions impose a substantial burden on sincere religious exercise, strict scrutiny applies. This is not new ground; it is a return to well-charted territory. See Wisconsin v. Yoder, 406 U. S. 205 (1972).
+
+The light of the Free Exercise Clause must not be dimmed by the shadow of bureaucratic convenience. The petitioners have carried their burden of showing that the closure strikes at the heart of their religious practice. The government has not carried its burden of showing that no less restrictive means exist.
+
+The judgment of the Court of Appeals is reversed, and the case is remanded for further proceedings consistent with this opinion.
+
+It is so ordered.
+
+JUSTICE THOMAS, dissenting.
+
+I
+
+The Court today plants the seeds of a doctrine that will bear bitter fruit. By grafting strict scrutiny onto the government's management of its own lands, the majority constructs a framework that is unworkable in practice and unmoored from the text of the Constitution.
+
+II
+
+The Free Exercise Clause shields citizens from laws that target religious practice. It does not hand them a key to every door the government chooses to lock. The majority's road leads to an impossible destination: a regime in which every land-management decision must run a gauntlet of religious objections. National parks are not temples, and the Constitution does not require the government to treat them as such.
+
+The majority leans on Sherbert and Yoder as twin pillars of its argument, but these precedents are crumbling foundations for the edifice the Court erects today. Employment Division v. Smith, 494 U. S. 872 (1990), drew a clear line: neutral, generally applicable laws do not trigger strict scrutiny. The closure at issue here is precisely such a law. It draws no distinction between the religious and the secular; it bars all persons equally.
+
+III
+
+The majority's balancing test is a ship without a rudder. Courts are ill-equipped to weigh the sincerity and centrality of religious claims against the government's conservation interests. Today's decision invites every future litigant to argue that their spiritual connection to a particular piece of land is the compass that should guide federal policy. This is not judicial restraint; it is judicial overreach dressed in the clothing of religious liberty.
+
+I respectfully dissent.

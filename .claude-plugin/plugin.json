@@ -1,0 +1,8 @@
+{
+  "name": "scotus-metaphor-analyzer",
+  "version": "1.0.0",
+  "description": "Systematically identifies and classifies conceptual metaphors in Supreme Court opinions using MIPVU, Lakoff & Johnson CMT, and a custom legal-metaphor taxonomy. Produces CSV output classifying each metaphor as deliberate, conventional, or borderline.",
+  "commands": "commands",
+  "agents": "agents",
+  "skills": "skills"
+}

@@ -1,0 +1,1 @@
+"case_name","case_citation","justice","opinion_type","section_heading","paragraph_number","exact_quote","source_domain","target_domain","conceptual_mapping","custom_category","classification","framework_used","deliberateness_justification","rhetorical_function","notes"
